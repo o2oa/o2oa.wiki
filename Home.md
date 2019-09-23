@@ -1,12 +1,12 @@
 # O2OA相关教程
 
-[安装管理及配置](https://app.gitbook.com/@o2oa/s/course/ping-tai-shi-shi)
+[安装管理及配置](https://o2oa.gitbook.io/course/ping-tai-shi-shi)
 
-[业务开发与设计](https://app.gitbook.com/@o2oa/s/course/liu-cheng-guan-li)
+[业务开发与设计](https://o2oa.gitbook.io/course/liu-cheng-guan-li)
 
-[平台内置应用介绍](https://app.gitbook.com/@o2oa/s/course/xi-tong-ying-yong-jie-shao)
+[平台内置应用介绍](https://o2oa.gitbook.io/course/xi-tong-ying-yong-jie-shao)
 
-[源码的编译及管理](https://app.gitbook.com/@o2oa/s/course/yuan-ma-de-bian-yi-ji-guan-li)
+[源码的编译及管理](https://o2oa.gitbook.io/course/yuan-ma-de-bian-yi-ji-guan-li)
 
 ***
 
